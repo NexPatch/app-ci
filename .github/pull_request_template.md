@@ -17,7 +17,7 @@ holds for the pages this change touches; write "n/a" after a line that does not 
 - [ ] **N7** Everything works by keyboard; nothing only on hover.
 - [ ] **F2, F5** Work over about 10 s has its own page with named steps; every finished action ends on a page that says what happened and what comes next.
 - [ ] **F4, F6** A wrong form keeps the input and says at the field what to fix; every list says why it is empty and offers the first action.
-- [ ] **L2, L3, L4, L5** No welcome text or hint that repeats a label; rare things behind `<details>`; no dialog for routine work; no navigation besides the shell and `app_nav`.
+- [ ] **L2, L3, L4, L5** No welcome text or hint that repeats a label; rare things behind `<details>`; no dialog for routine work; no navigation besides the shell and the side bar from `[[pages]]`.
 - [ ] **A1–A5** With an agent: one sentence before the start on what it does and how long it takes; next to the result, what to check; a failure offers a way on; what leaves our systems waits for a person's approval naming action, target and effect; uncertainty in words, never a percentage.
 
 ### The frame (plan 045)
